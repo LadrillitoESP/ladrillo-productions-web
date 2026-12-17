@@ -13,6 +13,12 @@ const CONFIG = {
   // Página del juego en itch.io. Vacío: no sale su botón.
   itch: "https://ladrillitoesp.itch.io/idle-riftdesk",
 
+  // Última entrada del devlog: sale en la portada. Vacío: no sale.
+  devlog: {
+    titulo: "Idle RiftDesk 0.1.0 ya está aquí",
+    url: "https://ladrillitoesp.itch.io/idle-riftdesk/devlog/1875650/idle-riftdesk-010-ya-est-aqu",
+  },
+
   // Copia del juego para probar la web en tu PC. No se publica: pesa demasiado
   // para GitHub y Vercel. Solo se usa al abrir la web desde tu PC.
   descargaLocal: "descarga/IdleRiftDesk.exe",

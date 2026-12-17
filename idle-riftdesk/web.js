@@ -29,6 +29,10 @@ for (const b of document.querySelectorAll(".descarga")) {
     b.setAttribute("aria-disabled", "true");
   }
 }
+if (CONFIG.devlog?.url) {
+  Object.assign($("novedad-enlace"), { href: CONFIG.devlog.url, textContent: CONFIG.devlog.titulo || "lee el anuncio" });
+  $("novedad").hidden = false;
+}
 if (CONFIG.itch) Object.assign($("itch"), { href: CONFIG.itch, hidden: false });
 for (const p of document.querySelectorAll(".version"))
   p.textContent = `Versión ${version}` + (/\.exe$/.test(descarga) && mb ? `, ${mb} MB` : "") + ". Windows de 64 bits.";

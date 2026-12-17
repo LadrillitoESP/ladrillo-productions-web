@@ -44,6 +44,9 @@ nav a:hover{text-decoration:underline;text-decoration-color:var(--oro);text-deco
 .portada .texto{display:grid;gap:22px;justify-items:start}
 .portada p{font-size:20px}
 .portada .detalle,.detalle{font-size:16px}
+.novedad{margin-top:-8px}
+.novedad a{color:inherit;font-weight:500;text-underline-offset:3px}
+.novedad[hidden]{display:none}
 .acciones{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
 .ventana img{width:100%}
 .ventana>img{image-rendering:auto;filter:drop-shadow(0 14px 0 #7a173388)}
