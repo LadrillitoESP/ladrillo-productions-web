@@ -1,0 +1,175 @@
+@font-face{font-family:Teko;src:url(fonts/teko.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Barlow;src:url(fonts/barlow.woff2) format("woff2");font-weight:500;font-display:swap}
+
+/* Colores del logo: carta azul y roja, grieta cian y marco dorado */
+:root{
+  color-scheme:dark;
+  --noche:#0B0D1A; --azul:#2B52B4; --azul-hondo:#1C2F7A; --rojo:#B5324A;
+  --cian:#5FF0FF; --oro:#FFD34D; --canto:#D98F1F; --hielo:#E6ECFF;
+  --px:10px;                       /* píxel de la grieta */
+  --corte:50%;                     /* dónde parte la portada */
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--noche);color:#fff;font:500 18px/1.5 Barlow,"Arial Narrow",system-ui,sans-serif;font-synthesis:none;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:Teko,Impact,sans-serif;font-weight:600;line-height:.95;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,5.6vw,84px)}
+h2{font-size:clamp(40px,4.6vw,64px)}
+h3{font-size:32px}
+p{margin:0;max-width:60ch;text-wrap:pretty}
+b{font-weight:500}
+ul,ol{list-style:none;margin:0;padding:0}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.banda{padding:clamp(56px,7vw,104px) max(5vw,16px,calc((100vw - 1240px)/2))}
+.pixel,.mono{image-rendering:pixelated}
+.saltar{position:absolute;left:-999px}
+.saltar:focus{left:16px;top:16px;background:var(--noche);padding:12px;z-index:9}
+
+/* Monigote: un fotograma de img/monigotes.png (52 x 50), a escala --k */
+.mono{display:block;width:calc(52px*var(--k));height:calc(50px*var(--k));background:url(img/monigotes.png) calc(-52px*var(--k)*var(--f,4)) calc(-50px*var(--k)*var(--fila)) / calc(520px*var(--k)) auto no-repeat}
+
+/* Portada: la carta del logo a lo grande */
+.cima{background:
+  url(img/grieta-v.png) var(--corte) 0/calc(14*var(--px)) auto repeat-y,
+  linear-gradient(90deg,var(--azul) var(--corte),var(--rojo) var(--corte));
+  image-rendering:pixelated;min-height:min(100vh,960px)}
+header.banda{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding-block:20px}
+.marca img{width:296px;max-width:62vw}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;font-size:19px}
+nav a{text-decoration:none;line-height:44px}
+nav a:hover{text-decoration:underline;text-decoration-color:var(--oro);text-decoration-thickness:3px;text-underline-offset:7px}
+.portada{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(90px,14vw,210px);align-items:center;padding-block:clamp(40px,7vw,96px) clamp(130px,13vw,190px)}
+.portada .texto{display:grid;gap:22px;justify-items:start}
+.portada p{font-size:20px}
+.portada .detalle,.detalle{font-size:16px}
+.acciones{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
+.ventana img{width:100%}
+.ventana>img{image-rendering:auto;filter:drop-shadow(0 14px 0 #7a173388)}
+#posando{display:flex;justify-content:space-around;padding-inline:5%;--k:2}
+#posando .mono{margin-bottom:-12px;margin-inline:-14px}
+
+/* Botones con el relieve de los del juego */
+.boton,button{font:500 20px/1.2 Barlow,"Arial Narrow",system-ui,sans-serif;display:inline-flex;align-items:center;min-height:52px;padding:12px 24px;border:0;border-radius:6px;cursor:pointer;text-decoration:none;background:var(--oro);color:#291F05;box-shadow:0 5px 0 var(--canto);transition:translate .1s,box-shadow .1s}
+.azul{background:var(--azul-hondo);color:#fff;box-shadow:0 5px 0 #12205A}
+.oscuro{background:var(--noche);color:#fff;box-shadow:0 5px 0 var(--canto)}
+.boton:hover,button:hover{translate:0 2px;box-shadow:0 3px 0 #0006}
+.boton:active,button:active{translate:0 5px;box-shadow:none}
+.boton[aria-disabled]{opacity:.75;cursor:default}
+
+/* Tráiler */
+.trailer{display:grid;gap:28px}
+.video{position:relative;aspect-ratio:16/9;background:#141627;border-radius:10px;overflow:hidden;display:grid;place-items:center}
+.video>*{grid-area:1/1}
+.video iframe,.video video{width:100%;height:100%;border:0}
+.video .fondo{width:100%;height:100%;object-fit:cover;opacity:.28}
+.video .centro{position:relative;display:grid;justify-items:center;gap:18px;padding:20px;text-align:center}
+.video .centro p{font-size:20px}
+
+/* El juego */
+.juego{background:var(--hielo);color:var(--noche);display:grid;gap:clamp(36px,4vw,56px)}
+.juego img,.escena{width:100%;border-radius:8px}
+.grande{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:center}
+.grande h3{font-size:clamp(36px,3.6vw,52px)}
+article h3+p{margin-top:8px}
+.grande p{font-size:20px}
+.vuelta img{order:2}
+.vuelta{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(20px,3vw,44px)}
+.dos h3{margin-top:18px}
+.escena{aspect-ratio:16/9;background:linear-gradient(#5B9BFF 0 34%,#3D74E0 34% 67%,var(--azul) 67% 88%,var(--noche) 88%);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;--k:2}
+.escena .mono{margin-bottom:calc(5.4% - 12px);flex:none}
+.escena .izq{scale:-1 1}
+
+/* Pasivas: dos equipos de ejemplo; se ve a quién afecta la del campeón pulsado */
+.pasivas{background:var(--noche);color:#fff;border-radius:14px;padding:clamp(24px,4vw,56px) clamp(16px,4vw,56px);display:grid;gap:clamp(24px,3vw,36px)}
+.pasivas .intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 48px;align-items:center}
+.pasivas .intro h3{font-size:clamp(42px,4.8vw,68px)}
+.pasivas .intro p{margin:0;font-size:20px}
+.equipos{display:grid;gap:18px;--k:2}
+.equipos>div{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(5px,1vw,14px);border-radius:10px;padding:10px clamp(6px,1vw,14px) 14px;background:var(--azul-hondo)}
+.equipos>.rival{background:#6E1C30}
+.equipos h4{grid-column:1/-1;margin:0;font:600 24px/1 Teko,Impact,sans-serif}
+.equipos button{position:relative;display:grid;justify-items:center;align-content:end;padding:30px 0 8px;font-size:17px;line-height:1.1;color:#fff;overflow:hidden;background:linear-gradient(var(--c),color-mix(in srgb,var(--c) 45%,var(--noche)) calc(100% - 34px),var(--noche) calc(100% - 34px));box-shadow:inset 0 0 0 2px #ffffff30}
+.equipos button .mono{margin-bottom:2px}
+.equipos button:hover{box-shadow:inset 0 0 0 2px #fff}
+.equipos button[aria-pressed=true]{box-shadow:inset 0 0 0 4px var(--oro)}
+.equipos button.nada>*{opacity:.35}
+.equipos .pct{position:absolute;top:6px;right:6px;font:600 25px/1 Teko,Impact,sans-serif;padding:4px 7px 1px;border-radius:5px;background:var(--noche);color:#7DD87A}
+.equipos .pct.menos{color:#FF8F8F}
+.explica{font-size:21px;max-width:none;min-height:3em}
+.explica b{color:var(--oro)}
+
+/* Campeones */
+.campeones{background:var(--azul-hondo);display:grid;gap:28px}
+.cabeza{display:grid;gap:10px}
+.ficha{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 24px;align-items:center;background:var(--noche);border-radius:10px;padding:18px 24px;min-height:150px;--k:2}
+.ficha .retrato{border-radius:8px;overflow:hidden}
+.ficha h3{font-size:38px}
+.ficha .rol{color:#B4C1EA}
+.ficha .pasiva{color:var(--oro)}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;--k:1.5}
+.lista button{display:grid;justify-items:center;align-content:end;gap:0;padding:6px 2px 7px;font-size:16px;color:#fff;background:linear-gradient(var(--c),color-mix(in srgb,var(--c) 45%,var(--noche)) 68%,var(--noche) 68%);box-shadow:inset 0 0 0 2px #ffffff30;overflow:hidden;line-height:1.1}
+.lista button:hover{box-shadow:inset 0 0 0 2px #fff}
+.lista button[aria-pressed=true]{box-shadow:inset 0 0 0 3px var(--oro)}
+.lista .mono{margin-top:-10px;margin-bottom:2px}
+
+/* Descarga */
+.descargar{background:var(--oro);color:var(--noche);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,6vw,96px);align-items:center}
+.descargar>div{display:grid;gap:22px;justify-items:start}
+.descargar>div>p:not(.detalle){font-size:21px}
+.descargar h2{font-size:clamp(48px,6vw,88px)}
+#bajar{font-size:23px;min-height:62px;padding-inline:30px}
+ol{display:grid;gap:26px}
+ol h3{margin-bottom:4px}
+.archivo{overflow-wrap:anywhere}
+
+/* Pie (deja sitio al que corre) */
+footer.banda{display:grid;grid-template-columns:auto minmax(0,1fr);gap:32px 64px;align-items:center;padding-bottom:150px}
+footer img{width:250px}
+#redes{display:flex;flex-wrap:wrap;gap:0 24px;line-height:44px;margin-top:10px}
+.legal{font-size:16px;color:#B4C1EA;justify-self:end}
+
+/* El campeón que corre por la página y la barrita del juego recogido */
+#pista{position:fixed;inset:auto 0 0;height:0;z-index:5;--k:2}
+#pista>*{position:absolute;left:0;bottom:0}
+#pista .mono{margin-left:-52px;bottom:-12px;pointer-events:none}
+#pista button.yo{all:unset;position:absolute;left:0;bottom:0;width:76px;height:84px;margin-left:-38px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#pista .nombre{bottom:calc(var(--alto)*2px + 4px);font:600 20px/1 Teko,Impact,sans-serif;white-space:nowrap;margin-left:-60px;width:120px;text-align:center;pointer-events:none;-webkit-text-stroke:4px var(--noche);paint-order:stroke fill}
+#pista .mas{bottom:96px;color:var(--oro);font:600 26px/1 Teko,Impact,sans-serif;-webkit-text-stroke:4px var(--noche);paint-order:stroke fill;pointer-events:none;animation:sube .9s ease-out forwards}
+@keyframes sube{to{transform:translateY(-46px);opacity:0}}
+#barra{position:fixed;right:12px;bottom:12px;z-index:6;display:flex;align-items:center;gap:12px;background:#14162A;border:1px solid #ffffff30;border-radius:8px;padding:6px 6px 8px 14px;font-size:18px;color:var(--oro)}
+#oro::before{content:"";display:inline-block;width:14px;height:14px;border:3px solid;border-radius:50%;margin-right:7px;vertical-align:-2px;background:radial-gradient(currentColor 0 2px,transparent 3px)}
+#barra button{min-height:44px;padding:6px 14px;font-size:17px;background:#3B4560;color:#fff;box-shadow:0 3px 0 #222A3F}
+
+@media(min-width:901px){.equipos{--k:3}.equipos button{padding-top:4px}}
+@media(max-width:900px){
+  /* La grieta se tumba: azul arriba, rojo abajo */
+  .cima{background:linear-gradient(var(--azul),var(--azul));--px:7px}
+  .portada{grid-template-columns:minmax(0,1fr);gap:0;padding:24px 0 0}
+  .portada .texto{padding:0 max(5vw,16px) 36px}
+  .ventana{background:url(img/grieta-h.png) 0 0/auto calc(14*var(--px)) repeat-x var(--rojo);padding:calc(14*var(--px) + 14px) max(5vw,16px) 110px}
+  .ventana>img{max-width:605px;margin-inline:auto}
+  .grande,.descargar{grid-template-columns:minmax(0,1fr)}
+  .vuelta img{order:0}
+  .pasivas .intro{grid-template-columns:minmax(0,1fr)}
+  footer.banda{grid-template-columns:minmax(0,1fr)}
+  .legal{justify-self:start}
+}
+@media(max-width:560px){
+  .dos{grid-template-columns:minmax(0,1fr)}
+  .equipos{--k:1.15}
+  .equipos button{font-size:13px;padding-top:28px;border-radius:5px}
+  .equipos .pct{font-size:20px;top:4px;right:50%;translate:50% 0}
+  .explica{min-height:6em}
+  .marca img{width:222px}
+  nav{width:100%;justify-content:space-between;gap:0 10px;font-size:18px}
+  #posando .mono:nth-child(n+4){display:none}
+  .ficha{padding:14px;gap:8px 14px;--k:1.5;align-content:start;min-height:210px}
+  .lista{grid-template-columns:repeat(auto-fill,minmax(92px,1fr))}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01s!important;transition:none!important}
+}

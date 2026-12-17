@@ -1,0 +1,7 @@
+# El juego no va en el repositorio (pasa de los 100 MB): se sube a GitHub Releases
+*.exe
+*.zip
+.vercel
+
+# Notas locales, con rutas de este PC
+CLAUDE.md

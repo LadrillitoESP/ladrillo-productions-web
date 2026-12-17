@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ladrillo Productions</title>
+<meta name="claude:search" content="Web de Ladrillo Productions, desarrolladora independiente de videojuegos de una sola persona, contada con humor. Presenta su primer juego, Idle RiftDesk, quién hay detrás y el contacto. Portada crema con una pirámide isométrica de ladrillos que el visitante termina de construir.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Hacemos videojuegos. Bueno, uno. Se llama Idle RiftDesk.">
+<meta name="theme-color" content="#F6EBDD">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ladrillo Productions">
+<meta property="og:description" content="Hacemos videojuegos. Bueno, uno.">
+<!-- Cuando tengas dominio, pon aquí la dirección completa: https://tudominio.com/img/compartir.png -->
+<meta property="og:image" content="img/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icono-180.png">
+<link rel="preload" href="fonts/bungee.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="banda">
+  <a class="marca" href="#inicio"><img src="img/logo.svg" width="774" height="253" alt="Ladrillo Productions, inicio"></a>
+  <nav aria-label="Principal">
+    <a href="#juego">Juego</a>
+    <a href="#estudio">Estudio</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main id="contenido">
+<section id="inicio" class="portada banda">
+  <div class="texto">
+    <h1>Hacemos videojuegos. Bueno, uno.</h1>
+    <p>Ladrillo Productions es un estudio indie de videojuegos con muchas ideas y ningún presupuesto. Nuestro primer juego se llama Idle RiftDesk y está medio pocho, pero es nuestro.</p>
+    <a class="boton" href="#juego">Ver el juego en cuestión</a>
+  </div>
+  <div class="obra">
+    <svg id="escena" viewBox="-265 -275 945 765" role="img" aria-label="Pirámide isométrica de ladrillos a medio construir"></svg>
+    <div class="mandos">
+      <button id="poner" type="button">Poner un ladrillo</button>
+      <span id="cuenta" role="status"></span>
+    </div>
+  </div>
+</section>
+
+<section id="juego" class="juego banda">
+  <div class="carta"><img class="pixel" src="img/carta.png" width="24" height="34" alt="Carta azul y roja partida por una grieta de luz"></div>
+  <div class="ficha">
+    <h2><img class="pixel" src="img/riftdesk.png" width="116" height="34" alt="Idle RiftDesk"></h2>
+    <p>Un juego idle sobre el League of Legends. Se puede jugar prácticamente solo, así que no tienes excusa.</p>
+    <dl>
+      <div><dt>Género</dt><dd>Idle, cartas</dd></div>
+      <div><dt>Estado</dt><dd id="estado">En desarrollo</dd></div>
+      <div><dt>Plataformas</dt><dd id="plataformas">Windows</dd></div>
+    </dl>
+    <div id="tiendas" class="tiendas"></div>
+  </div>
+  <div id="capturas" class="capturas" hidden></div>
+</section>
+
+<section id="estudio" class="estudio banda">
+  <h2>El equipo</h2>
+  <p>Yo soy el director, programador, becario y departamento de quejas. Las reuniones duran poco.</p>
+</section>
+
+</main>
+
+<footer id="contacto" class="banda">
+  <div>
+    <h2>Quejas y reclamaciones</h2>
+    <p>Si el juego peta, escríbeme. Si te gusta, también, que hace ilusión.</p>
+    <p id="correo"></p>
+    <ul id="redes" class="redes"></ul>
+  </div>
+  <img src="img/logo-oscuro.svg" width="774" height="253" alt="Ladrillo Productions" loading="lazy">
+  <p class="legal">Idle RiftDesk es un proyecto de fan no oficial. No está hecho, respaldado ni patrocinado por Riot Games. League of Legends y sus personajes son propiedad de Riot Games, Inc.</p>
+  <small>© <span id="anio">2026</span> Ladrillo Productions. Esta web no usa cookies. Las que había me las comí.</small>
+</footer>
+
+<script src="config.js"></script>
+<script src="web.js"></script>
+</body>
+</html>

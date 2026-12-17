@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Idle RiftDesk</title>
+<meta name="claude:search" content="Web del videojuego Idle RiftDesk, un juego idle con draft y combates 5 vs 5 tipo MOBA que vive en la parte de abajo del escritorio de Windows. Presenta el juego con capturas, tráiler, lista de campeones y descarga. Portada azul y roja partida por una grieta, con un campeón en pixel art corriendo por la página.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Un juego idle con draft y combates 5 vs 5 que vive en la parte de abajo de tu escritorio. Para Windows.">
+<meta name="theme-color" content="#2B52B4">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Idle RiftDesk">
+<meta property="og:description" content="Tú drafteas, ellos flamean al jungla.">
+<!-- Cuando tengas dominio, pon aquí la dirección completa: https://tudominio.com/img/compartir.png -->
+<meta property="og:image" content="img/compartir.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icono.png">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<main id="contenido">
+<div class="cima">
+<header class="banda">
+  <a class="marca" href="#contenido"><img class="pixel" src="img/logo.png" width="148" height="34" alt="Idle RiftDesk, inicio"></a>
+  <nav aria-label="Principal">
+    <a href="#trailer">Tráiler</a>
+    <a href="#juego">El juego</a>
+    <a href="#campeones">Campeones</a>
+    <a href="#descargar">Descargar</a>
+  </nav>
+</header>
+
+<section class="portada banda">
+  <div class="texto">
+    <h1>Tú drafteas, ellos flamean al jungla</h1>
+    <p>Idle RiftDesk es un juego Idle con draft y combates 5 vs 5 que vive en la parte de abajo de tu escritorio. Tus campeones ganan experiencia mientras trabajas, estudias o finges hacerlo.</p>
+    <div class="acciones">
+      <a class="boton descarga" href="#descargar">Descargar para Windows</a>
+      <a class="boton azul" href="#trailer">Ver el tráiler</a>
+    </div>
+    <p class="detalle version"></p>
+  </div>
+  <div class="ventana">
+    <div id="posando" aria-hidden="true"></div>
+    <img src="img/inicio.png" width="1024" height="576" alt="Pantalla de inicio del juego: botón Jugar, rango Oro III y Jinx entrenando con su barra de experiencia">
+  </div>
+</section>
+</div>
+
+<section id="trailer" class="trailer banda">
+  <h2>El tráiler</h2>
+  <div id="video" class="video"></div>
+</section>
+
+<section id="juego" class="juego banda">
+  <h2>Cómo se juega</h2>
+
+  <article class="grande">
+    <img src="img/draft.png" width="1024" height="576" loading="lazy" alt="El draft: los picks del rival arriba, los tuyos debajo con Qiyana en la jungla, y tu lista de campeones">
+    <div>
+      <h3>Primero, el draft</h3>
+      <p>El rival y tú elegís por turnos, un campeón por línea. Cada rol counterea a otros: la flecha verde dice que ganas el cruce y la roja, que mejor busques a otro. Y si el rival se te adelanta, ese campeón ya no es tuyo.</p>
+    </div>
+  </article>
+
+  <article class="pasivas">
+    <div class="intro">
+      <h3>Las pasivas deciden el draft</h3>
+      <p>Cada campeón tiene una que da o quita poder según quién haya en la partida. Un equipo que encaja puede ganar a otro con mejores cartas. Pulsa a cualquiera y mira a quién afecta la suya.</p>
+    </div>
+    <div id="equipos" class="equipos"></div>
+    <p id="explica" class="explica" role="status"></p>
+  </article>
+
+  <article class="grande vuelta">
+    <img src="img/combate.png" width="1024" height="576" loading="lazy" alt="Combate: el mapa con tres líneas y torres, tu equipo a la izquierda con Qiyana en la jungla y el rival a la derecha">
+    <div>
+      <h3>Después, el combate</h3>
+      <p>Cada línea empuja según el poder de sus campeones. Tú mandas al jungla a gankear donde haga falta. Por el camino salen el Dragón y Nashor, y quien se los lleva aprieta en todo el mapa.</p>
+    </div>
+  </article>
+
+  <div class="dos">
+    <article>
+      <img src="img/sobres.png" width="1024" height="576" loading="lazy" alt="Los cuatro sobres: Bronce, Plata, Oro y Platino">
+      <h3>Abre sobres</h3>
+      <p>Cada carta es un campeón con su línea, su rol y su liga. Las repetidas no se tiran: dan oro y experiencia.</p>
+    </article>
+    <article>
+      <div id="escena" class="escena" aria-hidden="true"></div>
+      <h3>Y déjalo entrenando</h3>
+      <p>El campeón que entrena corre por tu pantalla y se busca peleas. Si quieres, las juegas tú. Si no, se apaña.</p>
+    </article>
+  </div>
+</section>
+
+<section id="campeones" class="campeones banda">
+  <div class="cabeza">
+    <h2><span id="cuantos">45</span> campeones, cada uno con su pasiva</h2>
+    <p>Pulsa uno y se pondrá a entrenar en esta página.</p>
+  </div>
+  <div id="ficha" class="ficha" role="status"></div>
+  <div id="lista" class="lista"></div>
+</section>
+
+<section id="descargar" class="descargar banda">
+  <div>
+    <h2>Llévatelo al escritorio</h2>
+    <p>Gratis y sin instalador. Ocupa poco sitio en la pantalla, que es lo que importa.</p>
+    <a class="boton oscuro descarga" id="bajar" href="#descargar">Descargar para Windows</a>
+    <p class="detalle version"></p>
+  </div>
+  <ol>
+    <li><h3>Guárdalo</h3><p>Es un solo archivo, <span class="archivo">IdleRiftDesk.exe</span>. Si el navegador desconfía, elige conservarlo. Ponlo donde quieras.</p></li>
+    <li><h3>Ábrelo</h3><p>Si Windows dice que «protegió su PC», es porque el juego no lleva firma digital, que cuesta dinero. Pulsa «Más información» y «Ejecutar de todas formas».</p></li>
+    <li><h3>Abre tu primer sobre</h3><p>Empiezas con 10 campeones de regalo y un tutorial corto. La partida se guarda sola en tu PC.</p></li>
+  </ol>
+</section>
+</main>
+
+<footer class="banda">
+  <div>
+    <p id="estudio"><img src="img/ladrillo.svg" width="774" height="253" alt="Ladrillo Productions" loading="lazy"></p>
+    <ul id="redes"></ul>
+  </div>
+  <p class="legal">Idle RiftDesk es un proyecto de fan no oficial. No está hecho, respaldado ni patrocinado por Riot Games. League of Legends y sus personajes son propiedad de Riot Games, Inc.</p>
+</footer>
+
+<!-- El campeón que corre por la página, como en el juego -->
+<div id="pista" aria-hidden="true"></div>
+<div id="barra" role="group" aria-label="Campeón que corre por la página">
+  <span id="oro" title="Pulsa al campeón para ganar oro">0</span>
+  <button id="parar" type="button">Parar</button>
+</div>
+
+<script src="config.js"></script>
+<script src="datos.js"></script>
+<script src="pasivas.js"></script>
+<script src="web.js"></script>
+</body>
+</html>
