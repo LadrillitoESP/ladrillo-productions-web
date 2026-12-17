@@ -29,6 +29,7 @@ for (const b of document.querySelectorAll(".descarga")) {
     b.setAttribute("aria-disabled", "true");
   }
 }
+if (CONFIG.itch) Object.assign($("itch"), { href: CONFIG.itch, hidden: false });
 for (const p of document.querySelectorAll(".version"))
   p.textContent = `Versión ${version}` + (/\.exe$/.test(descarga) && mb ? `, ${mb} MB` : "") + ". Windows de 64 bits.";
 for (const [nombre, url] of Object.entries(CONFIG.redes))
