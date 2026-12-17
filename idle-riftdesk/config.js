@@ -11,7 +11,7 @@ const CONFIG = {
   descarga: "https://github.com/LadrillitoESP/ladrillo-productions-web/releases/latest/download/IdleRiftDesk.exe",
 
   // Página del juego en itch.io. Vacío: no sale su botón.
-  itch: "",
+  itch: "https://ladrillitoesp.itch.io/idle-riftdesk",
 
   // Copia del juego para probar la web en tu PC. No se publica: pesa demasiado
   // para GitHub y Vercel. Solo se usa al abrir la web desde tu PC.
