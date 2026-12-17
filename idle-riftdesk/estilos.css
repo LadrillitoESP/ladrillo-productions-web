@@ -10,7 +10,7 @@
   --corte:50%;                     /* dónde parte la portada */
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
 body{margin:0;background:var(--noche);color:#fff;font:500 18px/1.5 Barlow,"Arial Narrow",system-ui,sans-serif;font-synthesis:none;overflow-x:clip}
 img{max-width:100%;height:auto;display:block}
 h1,h2,h3{font-family:Teko,Impact,sans-serif;font-weight:600;line-height:.95;margin:0;text-wrap:balance}
