@@ -7,7 +7,8 @@ const CONFIG = {
 
   // Enlace público para descargar el juego (GitHub Releases, itch.io...).
   // Vacío: en la web publicada, los botones dicen "Descarga muy pronto".
-  descarga: "",
+  // Siempre la última versión publicada en GitHub Releases de este repositorio.
+  descarga: "https://github.com/LadrillitoESP/ladrillo-productions-web/releases/latest/download/IdleRiftDesk.exe",
 
   // Copia del juego para probar la web en tu PC. No se publica: pesa demasiado
   // para GitHub y Vercel. Solo se usa al abrir la web desde tu PC.
