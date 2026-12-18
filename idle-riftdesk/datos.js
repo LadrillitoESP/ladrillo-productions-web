@@ -1,6 +1,6 @@
 // Lo genera tools/make_web.py a partir del juego: no editar a mano.
 const JUEGO = {
- "version": "0.1.0",
+ "version": "0.2.0",
  "mb": 105,
  "roles": {
   "tank": "Tanque",
