@@ -15,8 +15,8 @@ const CONFIG = {
 
   // Última entrada del devlog: sale en la portada. Vacío: no sale.
   devlog: {
-    titulo: "Idle RiftDesk 0.1.0 ya está aquí",
-    url: "https://ladrillitoesp.itch.io/idle-riftdesk/devlog/1875650/idle-riftdesk-010-ya-est-aqu",
+    titulo: "Idle RiftDesk 0.3.0 se actualiza desde el propio juego",
+    url: "https://github.com/LadrillitoESP/ladrillo-productions-web/releases/tag/v0.3.0",
   },
 
   // Copia del juego para probar la web en tu PC. No se publica: pesa demasiado
