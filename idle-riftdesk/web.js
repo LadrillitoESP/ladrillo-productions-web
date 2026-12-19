@@ -57,7 +57,7 @@ if (yt) {
   }));
   video.append(fondo, crear("div", { className: "centro" }, ver));
 } else if (CONFIG.trailer) {
-  video.append(crear("video", { src: CONFIG.trailer, controls: true, preload: "metadata", playsInline: true }));
+  video.append(crear("video", { src: CONFIG.trailer, poster: "img/trailer.jpg", controls: true, preload: "metadata", playsInline: true }));
 } else {
   video.append(fondo, crear("div", { className: "centro" },
     crear("h3", { textContent: "Tráiler en camino" }),

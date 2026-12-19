@@ -3,7 +3,7 @@
 // La versión, el tamaño y los campeones salen del juego: python tools/make_web.py
 const CONFIG = {
   // Enlace de YouTube (https://youtu.be/...) o un vídeo propio ("video/trailer.mp4").
-  trailer: "",
+  trailer: "video/trailer.mp4",
 
   // Enlace público para descargar el juego (GitHub Releases, itch.io...).
   // Vacío: en la web publicada, los botones dicen "Descarga muy pronto".
