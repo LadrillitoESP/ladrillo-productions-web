@@ -1,6 +1,6 @@
 // Lo genera tools/make_web.py a partir del juego: no editar a mano.
 const JUEGO = {
- "version": "0.3.0",
+ "version": "0.4.0",
  "mb": 106,
  "roles": {
   "tank": "Tanque",
@@ -21,7 +21,7 @@ const JUEGO = {
     "mid"
    ],
    "pasiva": "Encanto adaptable",
-   "texto": "+8% de poder si hay uno o menos tanques enemigos pero si no -4% de poder a los ADC o asesinos enemigos",
+   "texto": "-5% de poder a ADC y asesinos rivales; +5% si hay 1 tanque rival o ninguno.",
    "alto": 25
   },
   {
@@ -155,7 +155,7 @@ const JUEGO = {
     "jungle"
    ],
    "pasiva": "Presa fácil",
-   "texto": "+10% de poder si el equipo rival tiene 1 tanque o ninguno.",
+   "texto": "+15% de poder si el equipo rival no tiene tanques.",
    "alto": 26
   },
   {
@@ -241,7 +241,7 @@ const JUEGO = {
     "mid"
    ],
    "pasiva": "Sin interrupciones",
-   "texto": "+10% de poder si el equipo rival tiene 3 campeones con stun o menos.",
+   "texto": "+5% de poder por cada campeón rival sin stun.",
    "alto": 22
   },
   {
@@ -400,7 +400,7 @@ const JUEGO = {
     "jungle"
    ],
    "pasiva": "Cañón de cristal",
-   "texto": "-5% de poder por cada tanque enemigo pero +10% de poder por cada ADC o duelista enemigo",
+   "texto": "-10% de poder por cada tanque enemigo pero +10% de poder por cada ADC o duelista enemigo",
    "alto": 24
   },
   {
