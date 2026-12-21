@@ -1,6 +1,6 @@
 // Lo genera tools/make_web.py a partir del juego: no editar a mano.
 const JUEGO = {
- "version": "0.4.1",
+ "version": "0.4.2",
  "mb": 106,
  "roles": {
   "tank": "Tanque",
@@ -561,7 +561,7 @@ const JUEGO = {
     "mid"
    ],
    "pasiva": "Bombardeo",
-   "texto": "-6% de poder a los rivales de su línea.",
+   "texto": "-6% de poder al rival de su línea.",
    "alto": 32
   }
  ]
